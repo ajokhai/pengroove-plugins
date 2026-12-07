@@ -1,5 +1,5 @@
 {
-  "generatedFor": "1.60.6",
+  "generatedFor": "1.60.7",
   "plugins": [
     {
       "id": "automations",
@@ -54,8 +54,13 @@
       ],
       "group": "Website",
       "icon": "blog",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "changes": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-07",
+          "notes": "Your site's own code can write a post's structured data for search engines, and an imported post whose cover has a WebP copy beside it on your site uses the copy. Needs admin 1.60.7 or later."
+        },
         {
           "version": "1.3.0",
           "date": "2026-11-24",
@@ -93,8 +98,13 @@
       ],
       "group": "Sales",
       "icon": "bookings",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "changes": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-07",
+          "notes": "Two new things an automation can start on: \"A booked session is coming up\" (counted from 24 hours before it, so a call reminder; none for a session booked under 6 hours ahead, and none once the call has started) and \"A booked session ends\" (a thank-you). Both move when a session is rescheduled and stop when it's cancelled, and {booking_time} and {meeting_link} are read from the booking when each email goes. The booking confirmation's subject, heading and message can be set in Email. Needs admin 1.60.7 or later."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-14",
@@ -548,8 +558,13 @@
       ],
       "group": "Marketing",
       "icon": "newsletter",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "changes": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-07",
+          "notes": "Your site's own code can add an address to the newsletter list (joinList), as the footer signup does, for a form of its own such as an exit popup."
+        },
         {
           "version": "1.2.1",
           "date": "2026-11-24",
@@ -734,8 +749,13 @@
       ],
       "group": "Marketing",
       "icon": "testimonials",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "changes": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-07",
+          "notes": "{review_link} works in an email after \"A booked session ends\" too, asking about the session. Needs admin 1.60.7 or later."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-14",
@@ -938,8 +958,13 @@
       ],
       "group": "Website",
       "icon": "storefront",
-      "version": "1.5.1",
+      "version": "1.6.0",
       "changes": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-07",
+          "notes": "Your site's own code can tidy a policy page's text before it shows, such as tags left open by text pasted from another shop, and can add something at the end of every shop page for visitors (site.config BodyEnd), such as its own popup; that isn't drawn on your preview or at checkout. A policy's or page's text pasted with a stray closing tag no longer breaks the page around it. Needs admin 1.60.7 or later."
+        },
         {
           "version": "1.5.1",
           "date": "2026-11-27",

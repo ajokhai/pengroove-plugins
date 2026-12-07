@@ -1,6 +1,32 @@
 {
-  "latest": "1.60.6",
+  "latest": "1.60.7",
   "releases": [
+    {
+      "version": "1.60.7",
+      "date": "2026-12-07",
+      "notes": [
+        {
+          "kind": "new",
+          "text": "Plugins page: each plugin is listed once with one clear button, and you can now remove any plugin, including ones that came with your site. Its data is kept, so getting it again brings it back as it was"
+        },
+        {
+          "kind": "new",
+          "text": "Booked calls can send a reminder before the call and a thank-you after it, and you can reword the booking confirmation email"
+        },
+        {
+          "kind": "fix",
+          "text": "Text pasted into a policy or page can no longer break the page's layout"
+        },
+        {
+          "kind": "fix",
+          "text": "Plugins are checked against the admin version your site actually runs, so you're never offered one that won't work"
+        },
+        {
+          "kind": "new",
+          "text": "Sites with their own design get more control: their own popups, product editor sections, search-engine details for posts, and sitemap"
+        }
+      ]
+    },
     {
       "version": "1.60.6",
       "date": "2026-12-07",
