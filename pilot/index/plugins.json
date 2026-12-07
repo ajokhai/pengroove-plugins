@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "serial": 14,
-  "issued": "2026-12-07T21:31:58.224Z",
+  "serial": 15,
+  "issued": "2026-12-07T22:16:26.843Z",
   "keyId": "josh-2026-11",
   "plugins": {
     "automations": {
@@ -1395,6 +1395,25 @@
       "minimum": "0.0.0",
       "yanked": false,
       "versions": [
+        {
+          "version": "1.6.1",
+          "file": "storefront-1.6.1.pgz",
+          "sha256": "2ed646ec830cb67b36264848a7458f8baf7f25f38f45f75ce053d88d1379a012",
+          "size": 15442,
+          "adminRange": ">=1.60.8 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "store"
+          ],
+          "backends": [
+            "neon",
+            "pg",
+            "mongo"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
         {
           "version": "1.6.0",
           "file": "storefront-1.6.0.pgz",
