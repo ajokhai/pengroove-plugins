@@ -1,5 +1,5 @@
 {
-  "generatedFor": "1.60.4",
+  "generatedFor": "1.60.6",
   "plugins": [
     {
       "id": "automations",
@@ -54,8 +54,13 @@
       ],
       "group": "Website",
       "icon": "blog",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "changes": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-24",
+          "notes": "Posts can be duplicated, published or unpublished from the list, given their own read time, and (when they have an order of their own, as an old site's posts do) moved up and down; the import also keeps each old post's place in the old list. Its help has a tour. A site's own code can set the head tags of /blog and of each post (site.config metadata). Needs admin 1.60.5 or later."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-23",
@@ -279,8 +284,13 @@
       ],
       "group": "Customers",
       "icon": "form",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "changes": [
+        {
+          "version": "1.6.0",
+          "date": "2026-11-24",
+          "notes": "Your site's own code can set the head tags (title, description, canonical) of the inquiry form page (site.config metadata). Needs admin 1.60.5 or later."
+        },
         {
           "version": "1.5.0",
           "date": "2026-11-23",
@@ -455,8 +465,13 @@
       ],
       "group": "Customers",
       "icon": "customers",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "changes": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-07",
+          "notes": "The help says how a join form of your site's own reaches your members: answers under a member field's key fill that field, and every other answer stays on the application, with its question. Needs admin 1.60.3 or later."
+        },
         {
           "version": "1.3.1",
           "date": "2026-11-16",
@@ -533,8 +548,13 @@
       ],
       "group": "Marketing",
       "icon": "newsletter",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "changes": [
+        {
+          "version": "1.2.1",
+          "date": "2026-11-24",
+          "notes": "Its help points to where the email provider's key is now: Email → Sending."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-14",
@@ -572,8 +592,18 @@
       ],
       "group": "Sales",
       "icon": "connection",
-      "version": "1.3.0",
+      "version": "1.4.1",
       "changes": [
+        {
+          "version": "1.4.1",
+          "date": "2026-11-27",
+          "notes": "A site's own thank-you page can show what was just bought: the tool, its access code and when access ends. Needs admin 1.60.5 or later."
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-24",
+          "notes": "The product editor shows what buyers can pick at checkout (the product for its days, with the extension, and the extension alone), priced as checkout charges them, beside the Access card. Needs admin 1.60.5 or later."
+        },
         {
           "version": "1.3.0",
           "date": "2026-11-23",
@@ -616,8 +646,13 @@
       ],
       "group": "Payments",
       "icon": "payments",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "changes": [
+        {
+          "version": "1.3.1",
+          "date": "2026-11-24",
+          "notes": "Its help says the email keys, Verify connection and the test email are on Email → Sending."
+        },
         {
           "version": "1.3.0",
           "date": "2026-11-15",
@@ -820,8 +855,13 @@
       ],
       "group": "Sales",
       "icon": "orders",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "changes": [
+        {
+          "version": "1.9.0",
+          "date": "2026-11-24",
+          "notes": "Your site's own code can draw the thank-you page, the cancelled page and the moment a saved cart is put back, in its own design; the cart is still emptied and restored as before. Without it, the admin's own are used. Needs admin 1.60.6 or later."
+        },
         {
           "version": "1.8.0",
           "date": "2026-11-23",
@@ -898,8 +938,18 @@
       ],
       "group": "Website",
       "icon": "storefront",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "changes": [
+        {
+          "version": "1.5.1",
+          "date": "2026-11-27",
+          "notes": "Your site's own code can set the account page's first paragraph (site.config accountIntro). Needs admin 1.60.6 or later."
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-24",
+          "notes": "Your site's own code can set the head tags (title, description, canonical) of the products page and the contact page (site.config metadata). Needs admin 1.60.5 or later."
+        },
         {
           "version": "1.4.0",
           "date": "2026-11-23",

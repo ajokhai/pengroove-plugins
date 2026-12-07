@@ -1,6 +1,36 @@
 {
-  "latest": "1.60.4",
+  "latest": "1.60.6",
   "releases": [
+    {
+      "version": "1.60.6",
+      "date": "2026-12-07",
+      "notes": [
+        {
+          "kind": "fix",
+          "text": "Signing in is safer: the sign-in page only ever sends you to a page on your own site, and signing out fully signs you out"
+        },
+        {
+          "kind": "new",
+          "text": "Blog: duplicate a post, publish or unpublish straight from the list, set each post's read time, and put posts in your own order"
+        },
+        {
+          "kind": "new",
+          "text": "Products that unlock a paid tool show exactly what buyers can pick, beside the product"
+        },
+        {
+          "kind": "fix",
+          "text": "Email: Verify connection and the Test button are back for Resend and Loops"
+        },
+        {
+          "kind": "fix",
+          "text": "With a plugin switched off, its page no longer links to screens that aren't there"
+        },
+        {
+          "kind": "new",
+          "text": "Sites with their own design can now draw their own thank-you, cancelled and cart-restore pages, and set their own page titles"
+        }
+      ]
+    },
     {
       "version": "1.60.4",
       "date": "2026-11-24",
