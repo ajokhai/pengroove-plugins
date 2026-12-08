@@ -1,5 +1,5 @@
 {
-  "generatedFor": "1.60.8",
+  "generatedFor": "1.60.9",
   "plugins": [
     {
       "id": "automations",
@@ -875,8 +875,13 @@
       ],
       "group": "Sales",
       "icon": "orders",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "changes": [
+        {
+          "version": "1.9.1",
+          "date": "2026-12-08",
+          "notes": "A product's page names its own address as the canonical, as search engines expect, and your site's own code can change its head tags. A move between databases can check that your orders and customers read the same on both. Needs admin 1.60.9 or later."
+        },
         {
           "version": "1.9.0",
           "date": "2026-11-24",
@@ -958,8 +963,13 @@
       ],
       "group": "Website",
       "icon": "storefront",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "changes": [
+        {
+          "version": "1.6.2",
+          "date": "2026-12-08",
+          "notes": "Policies, added pages and the account page name their own address as the canonical, as search engines expect, and your site's own code can change their head tags. Needs admin 1.60.9 or later."
+        },
         {
           "version": "1.6.1",
           "date": "2026-12-07",

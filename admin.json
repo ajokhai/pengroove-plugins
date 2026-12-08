@@ -1,6 +1,24 @@
 {
-  "latest": "1.60.8",
+  "latest": "1.60.9",
   "releases": [
+    {
+      "version": "1.60.9",
+      "date": "2026-12-08",
+      "notes": [
+        {
+          "kind": "new",
+          "text": "Policy pages, your own pages, products and the account page each tell search engines their own address, so they aren't mistaken for copies of another page"
+        },
+        {
+          "kind": "new",
+          "text": "Sites with their own design can set the search title, description and address of policy pages, added pages and products"
+        },
+        {
+          "kind": "new",
+          "text": "Better tools for moving a site's database to MongoDB: a check before the move, a row-by-row comparison after it, and a way back if needed"
+        }
+      ]
+    },
     {
       "version": "1.60.8",
       "date": "2026-12-07",

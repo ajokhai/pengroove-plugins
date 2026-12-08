@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "serial": 15,
-  "issued": "2026-12-07T22:16:26.843Z",
+  "serial": 16,
+  "issued": "2026-12-08T15:40:12.788Z",
   "keyId": "josh-2026-11",
   "plugins": {
     "automations": {
@@ -42,6 +42,18 @@
           "sha256": "fe16bf12f118bb506497f64b81d8205fb55588dba5a991cd7c48536787312248",
           "size": 8164,
           "adminRange": ">=1.57.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "automations-1.0.0.pgz",
+          "sha256": "444a3a87d28658bd6bd25c508fb53cda94f1501c4d193b7a2b264448af959fa0",
+          "size": 7452,
+          "adminRange": ">=1.56.0 <2.0.0",
           "api": 1,
           "requires": [],
           "enhances": [],
@@ -295,6 +307,21 @@
           ],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "chat-1.0.0.pgz",
+          "sha256": "e4318e3e2f788542807bbe748bc75728d49dff2122e9c712234e2bc27733a395",
+          "size": 64082,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "forms",
+            "conversions"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -347,6 +374,20 @@
           "enhances": [],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "conversions-1.0.0.pgz",
+          "sha256": "e60fc1378c3db25353e2575ad86d3b55487ffeb5f73e3132fe9ae42ca6c0972c",
+          "size": 4468,
+          "adminRange": ">=1.56.0 <2.0.0",
+          "api": 1,
+          "requires": [
+            "store"
+          ],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -383,6 +424,18 @@
           "sha256": "05441821af9bf16f0305f0d1a5858c5fb7bdb95dbd043b8f3593834659170237",
           "size": 3540,
           "adminRange": ">=1.57.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "cookie-consent-1.0.0.pgz",
+          "sha256": "7b5d4a72e53dbeb2a15830b78c9530894c8eb95fadc003556150ef4aa2565bbf",
+          "size": 3298,
+          "adminRange": ">=1.52.0 <2.0.0",
           "api": 1,
           "requires": [],
           "enhances": [],
@@ -517,6 +570,22 @@
           "sha256": "79d147767bf9dae7e8b2cd03e91e6bcb7f7d35a73ccb4c7c52fbf89409debd1f",
           "size": 34995,
           "adminRange": ">=1.57.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "store",
+            "cookie-consent",
+            "membership"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
+        {
+          "version": "1.1.0",
+          "file": "imported-pages-1.1.0.pgz",
+          "sha256": "9c8d87df31fe821df69fefa9f0845d0f672e6fd7def5884c0034f5d7e280d855",
+          "size": 34929,
+          "adminRange": ">=1.52.0 <2.0.0",
           "api": 1,
           "requires": [],
           "enhances": [
@@ -730,6 +799,21 @@
           ],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.1.0",
+          "file": "membership-1.1.0.pgz",
+          "sha256": "f86309c1b8b79f0ab450a0aa2afcccdb73dd9cad0b333924aa0a10f96c64f66c",
+          "size": 62968,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "forms",
+            "automations"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -859,6 +943,22 @@
           ],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "newsletter-1.0.0.pgz",
+          "sha256": "516d4639c3b606bd2ea88c9d62a9c74ceef024de275ff5b2432be55698cca0c3",
+          "size": 8584,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "storefront",
+            "store",
+            "automations"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -942,6 +1042,20 @@
           "sha256": "734ab8ebcf8a4f9d87f449830db4392ab146ebf70af5ecc0cf9426aedfd341e3",
           "size": 16794,
           "adminRange": ">=1.57.0 <2.0.0",
+          "api": 1,
+          "requires": [
+            "store"
+          ],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "paid-access-1.0.0.pgz",
+          "sha256": "68914046225b8480e7d6f363f3cf56882ef37a3cd11819ead3f525d3c3239c72",
+          "size": 16557,
+          "adminRange": ">=1.52.0 <2.0.0",
           "api": 1,
           "requires": [
             "store"
@@ -1093,6 +1207,20 @@
           "enhances": [],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "promo-codes-1.0.0.pgz",
+          "sha256": "217c01bb9232ef30f48574601127b521a6ea62b099c511ab945160b0628be5be",
+          "size": 15141,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [
+            "store"
+          ],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -1172,6 +1300,22 @@
           ],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "reviews-1.0.0.pgz",
+          "sha256": "0f2f475f2b5d3f6468ac5ed74e5c019406203b39b348c31b2a3711066686f540",
+          "size": 16390,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "store",
+            "bookings",
+            "automations"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -1219,6 +1363,34 @@
           "enhances": [],
           "minimum": "0.0.0",
           "yanked": false
+        },
+        {
+          "version": "1.0.1",
+          "file": "shipping-1.0.1.pgz",
+          "sha256": "1ae5dca85d20c7b62339f6b3b61914011d80e061e83eea07adad5f86ec838b44",
+          "size": 6778,
+          "adminRange": ">=1.56.0 <2.0.0",
+          "api": 1,
+          "requires": [
+            "store"
+          ],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
+        {
+          "version": "1.0.0",
+          "file": "shipping-1.0.0.pgz",
+          "sha256": "298eade24b4e1db93270166321740c0ecd29f22f9905bdac76cdcaba4f94ae11",
+          "size": 6718,
+          "adminRange": ">=1.52.0 <2.0.0",
+          "api": 1,
+          "requires": [
+            "store"
+          ],
+          "enhances": [],
+          "minimum": "0.0.0",
+          "yanked": false
         }
       ]
     },
@@ -1239,6 +1411,25 @@
       "minimum": "0.0.0",
       "yanked": false,
       "versions": [
+        {
+          "version": "1.9.1",
+          "file": "store-1.9.1.pgz",
+          "sha256": "19b700085405c076fb7f5d2ea4a39853aecc69ec8c9f7bbfd6c4d1c8c5f44881",
+          "size": 154178,
+          "adminRange": ">=1.60.9 <2.0.0",
+          "api": 1,
+          "requires": [
+            "payments"
+          ],
+          "enhances": [],
+          "backends": [
+            "neon",
+            "pg",
+            "mongo"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
         {
           "version": "1.9.0",
           "file": "store-1.9.0.pgz",
@@ -1395,6 +1586,25 @@
       "minimum": "0.0.0",
       "yanked": false,
       "versions": [
+        {
+          "version": "1.6.2",
+          "file": "storefront-1.6.2.pgz",
+          "sha256": "dbf667aa72cb9671fad088b4c1f1cb1995d887794e7768b6db4d8e73d5b36153",
+          "size": 15619,
+          "adminRange": ">=1.60.9 <2.0.0",
+          "api": 1,
+          "requires": [],
+          "enhances": [
+            "store"
+          ],
+          "backends": [
+            "neon",
+            "pg",
+            "mongo"
+          ],
+          "minimum": "0.0.0",
+          "yanked": false
+        },
         {
           "version": "1.6.1",
           "file": "storefront-1.6.1.pgz",
