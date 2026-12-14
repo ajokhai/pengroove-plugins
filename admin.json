@@ -1,6 +1,20 @@
 {
-  "latest": "1.60.9",
+  "latest": "1.60.11",
   "releases": [
+    {
+      "version": "1.60.11",
+      "date": "2026-12-14",
+      "notes": [
+        {
+          "kind": "fix",
+          "text": "Meta's pixel now records page views and add-to-carts on product pages; the site's security settings had been blocking them"
+        },
+        {
+          "kind": "fix",
+          "text": "The ₦ sign shows in the site's own font again"
+        }
+      ]
+    },
     {
       "version": "1.60.9",
       "date": "2026-12-08",
