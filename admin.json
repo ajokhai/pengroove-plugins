@@ -1,6 +1,50 @@
 {
-  "latest": "1.60.11",
+  "latest": "1.61.0",
   "releases": [
+    {
+      "version": "1.61.0",
+      "date": "2026-12-15",
+      "notes": [
+        {
+          "kind": "new",
+          "text": "Shipping rates: a new plugin to download from Plugins. Set delivery options (by country, with a price, free over an amount, or pickup); buyers pick one at checkout and it's added to the total"
+        },
+        {
+          "kind": "new",
+          "text": "Promo codes can make an order free: 100% codes, amounts bigger than the order, and a \"Free delivery too\" option"
+        },
+        {
+          "kind": "new",
+          "text": "Marketing & tracking: a Test connection button for each pixel and server token, showing whether the network really received the test"
+        },
+        {
+          "kind": "fix",
+          "text": "Events sent to Meta and TikTok only count as sent when the network confirms it, and the last error is shown"
+        },
+        {
+          "kind": "fix",
+          "text": "The Save bar now saves a pasted token, and says if one wasn't saved"
+        },
+        {
+          "kind": "fix",
+          "text": "Server events report the page the buyer was on, including checkouts from your own website"
+        },
+        {
+          "kind": "fix",
+          "text": "Refund works on free (₦0) orders"
+        },
+        {
+          "kind": "fix",
+          "text": "Duplicate page is a button, so a link can never create a copy by accident"
+        }
+      ],
+      "plugins": [
+        {
+          "name": "Shipping",
+          "description": "Charge for delivery: options by country, free over an amount or pickup"
+        }
+      ]
+    },
     {
       "version": "1.60.11",
       "date": "2026-12-14",

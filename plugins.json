@@ -1,5 +1,5 @@
 {
-  "generatedFor": "1.60.9",
+  "generatedFor": "1.61.0",
   "plugins": [
     {
       "id": "automations",
@@ -702,7 +702,7 @@
       "summary": "Discount codes and links that apply them for buyers",
       "description": "Discount codes, ?promo= links and the price adjustment at checkout.",
       "features": [
-        "Percentage or fixed amount off, on every product or only the ones you pick",
+        "Percentage or fixed amount off, on every product or only the ones you pick, up to a free order with free delivery",
         "Set start and end dates, a minimum order and a limit on uses",
         "Allow one use per customer, checked against the email they pay with",
         "Share a link that applies the code, remembered for 30 days",
@@ -710,8 +710,13 @@
       ],
       "group": "Sales",
       "icon": "promos",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "changes": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-14",
+          "notes": "A code can make an order free: 100% off, or a fixed amount as big as what it covers, and the order completes without a payment. \"Free delivery too\" on a code takes off whatever delivery would have cost. Needs admin 1.61.0 or later."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-14",
@@ -785,16 +790,21 @@
       "summary": "Report sales to your ad accounts even when ad blockers hide them",
       "description": "Sends purchases to Meta, TikTok and Google Analytics from the server.",
       "features": [
-        "Sends sales to Meta, TikTok and Google Analytics from your site's server",
-        "Reports add to cart, checkout started, purchases and bookings",
+        "Sends add to cart, checkout, sales and bookings to Meta, TikTok and Google from your server",
         "A sale seen by both the browser and the server is counted once",
         "Email addresses and phone numbers are scrambled before they're sent",
-        "See every event and how many were sent in the last 30 days"
+        "See every event and how many were sent in the last 30 days",
+        "Test connection for each token: every event, tested with the network"
       ],
       "group": "Marketing",
       "icon": "tracking",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "changes": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-14",
+          "notes": "Test connection next to each token tests every event with that network under a test code; a send only counts as sent when the network says it received it; a TikTok test event code. Each result shows the day it ran, with Test again; a pixel test also checks this browser can load the pixel. Needs admin 1.61.0 or later."
+        },
         {
           "version": "1.2.0",
           "date": "2026-11-14",
@@ -817,6 +827,30 @@
         }
       ],
       "since": "1.51.0"
+    },
+    {
+      "id": "shipping-rates",
+      "name": "Shipping",
+      "summary": "Charge for delivery: options by country, free over an amount or pickup",
+      "description": "Lets buyers pick a delivery option at checkout, adds its price to the charge and keeps it on the order.",
+      "features": [
+        "Delivery options priced in your store's currency, for every country or only the ones you list",
+        "Free delivery when an order reaches an amount you set",
+        "Pickup options, which aren't marked as something to send",
+        "In other markets, delivery is converted the way your product prices are",
+        "The option and what it cost show on the order, in its emails and in the export"
+      ],
+      "group": "Sales",
+      "icon": "truck",
+      "version": "1.0.0",
+      "changes": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-08",
+          "notes": "First release: delivery options by country, free over an amount and pickup, charged at checkout. A promo code with \"Free delivery too\" (Promo codes 1.3.0) takes the delivery off, and checkout doesn't offer \"Complete order (Free)\" while delivery is still to pay. Needs admin 1.61.0 or later."
+        }
+      ],
+      "since": "1.61.0"
     },
     {
       "id": "shipping",
@@ -875,8 +909,13 @@
       ],
       "group": "Sales",
       "icon": "orders",
-      "version": "1.9.1",
+      "version": "1.10.0",
       "changes": [
+        {
+          "version": "1.10.0",
+          "date": "2026-12-15",
+          "notes": "A separate website's checkout (API) can send page_url, the page the buyer checked out from, so the ad networks' server-side purchase names that page instead of the website's home page. Refund on a paid ₦0 order (a free product, or a promo code that made it free) marks it refunded without asking the payment provider, which has no payment to return, and tells your automations and webhooks as any refund does. Before, it said the order was already refunded in full and left it paid. Checkout doesn't say \"Complete order (Free)\" for a ₦0 order that still pays for delivery (Shipping rates), unless the promo code makes delivery free too. Needs admin 1.61.0 or later."
+        },
         {
           "version": "1.9.1",
           "date": "2026-12-08",
